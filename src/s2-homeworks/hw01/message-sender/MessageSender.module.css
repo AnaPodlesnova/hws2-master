@@ -1,0 +1,63 @@
+.sendForm {
+ display: flex;
+    align-items: center;
+    gap: clamp(12px, 3.44vw, 44px);
+    width: 100%;
+    margin-top: 56px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.textarea {
+    flex: 1;
+    min-width: 0;
+    height: 40px;
+    min-height: 40px;
+    max-height: 150px;
+    padding: 10px 24px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+
+    background-color: #f5f7fb;
+    color: #000000;
+
+    border: none;
+    border-radius: 20px;
+    resize: none;
+    overflow-y: auto;
+
+    box-shadow:
+        0 5px 20px rgba(29, 33, 38, 0.03),
+        0 1px 2px rgba(29, 33, 38, 0.1);
+}
+
+.button {
+    width: 120px;
+    height: 40px;
+    flex-shrink: 0;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+
+    background-color: #0066cc;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.button:hover {
+   background-color: #0052a3;
+}
+.button:active {
+    background-color: #003d7a;
+    transform: scale(0.97);
+}
